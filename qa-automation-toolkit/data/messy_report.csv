@@ -1,0 +1,43 @@
+ Task ID ,Project,Category,Owner,Volume,Status,Due Date,Delivered Date,QA Score
+t-001,Project Beta,Marketing,Neha,971,In Progress,11 Nov 2026,2026-11-11,97.3
+t-002,Project Alpha ,E-learning,Asha,2171,done ,7 Nov 2026,06/11/2026,71.8
+t-003,Project Alpha,E-learning,Asha,2011,Done,19 Nov 2026,2026-11-18,78.7
+t-004,Project Alpha ,Software,,4964,Complete,05/11/2026,2026-11-06,86.4
+t-005,Project Alpha,E-learning,Neha,3702,In Progress,03/11/2026,4 Nov 2026,97.7
+t-006,Project Alpha,Software,Asha,4905,WIP,12 Nov 2026,12/11/2026,96.3
+t-007,Project Gamma,Marketing,Neha,3625,COMPLETED,15/11/2026,2026-11-15,98.0
+t-008,Project Gamma,Legal,Meera,3068,On Hold,14 Nov 2026,13/11/2026,72.1
+t-009,Project Beta,Marketing,Meera,4934,Reviewing??,03/11/2026,3 Nov 2026,81.6
+t-010,Project Beta ,Software,Neha,1159,On Hold,2026-11-12,2026-11-11,93.0
+t-011,Project Alpha ,E-learning,Karan,860,COMPLETED,05/11/2026,07/11/2026,86.5
+t-012,Project Gamma ,E-learning,Meera,3316,Complete,2026-11-05,2026-11-05,75.3
+t-013,Project Alpha,E-learning,Neha,1693,WIP,08/11/2026,2026-11-10,140.0
+t-014,Project Gamma ,Software,Neha,642,On Hold,18 Nov 2026,18 Nov 2026,81.8
+t-015,Project Alpha ,E-learning,Asha,1761,done ,2026-11-13,13/11/2026,74.9
+t-016,Project Alpha,Marketing,Neha,1439,done ,11/11/2026,12 Nov 2026,70.8
+t-017,Project Beta,Legal,Meera,3183,On Hold,2026-11-07,2026-11-08,95.5
+t-018,Project Beta ,Marketing,Ravi,1037,In Progress,15 Nov 2026,15/11/2026,84.4
+t-019,Project Alpha,Legal,Ravi,4649,Done,6 Nov 2026,07/11/2026,99.4
+t-020,Project Beta ,Software,Meera,2025,In Progress,3 Nov 2026,2026-11-05,88.4
+t-021,Project Beta,Software,Neha,4236,In Progress,7 Nov 2026,2026-11-07,99.7
+t-022,Project Beta,Legal,Karan,3063,In Progress,2026-11-09,2026-11-09,73.1
+t-023,Project Beta,E-learning,Neha,215,On Hold,16 Nov 2026,16/11/2026,94.0
+t-024,Project Alpha ,Software,Karan,1662,pending,3 Nov 2026,05/11/2026,72.6
+t-025,Project Beta,Software,Ravi,1240,Done,2026-11-13,13 Nov 2026,97.1
+t-026,Project Gamma ,Legal,Ravi,4694,COMPLETED,2026-11-21,2026-11-21,94.0
+t-027,Project Gamma,E-learning,Ravi,1928,Done,21/11/2026,2026-11-20,78.8
+t-028,Project Beta ,E-learning,Ravi,698,In Progress,08/11/2026,9 Nov 2026,87.5
+t-029,Project Gamma,Software,Neha,4382,Done,17/11/2026,2026-11-17,88.3
+t-030,Project Alpha ,Marketing,Neha,705,In Progress,5 Nov 2026,5 Nov 2026,85.9
+t-031,Project Gamma,Software,Ravi,2468,Done,2026-11-16,15 Nov 2026,83.6
+t-032,Project Beta ,Software,Meera,3905,On Hold,1 Nov 2026,2026-10-31,91.0
+t-033,Project Alpha ,Software,Karan,1196,pending,09/11/2026,10/11/2026,72.2
+t-034,Project Alpha,Legal,Asha,1465,In Progress,2026-11-08,08/11/2026,96.5
+t-035,Project Gamma,E-learning,Karan,1533,Complete,2026-11-15,15 Nov 2026,82.9
+t-036,Project Beta ,Software,Meera,2809,done ,17 Nov 2026,17/11/2026,70.6
+t-037,Project Beta,E-learning,Meera,4438,WIP,18 Nov 2026,2026-11-18,73.4
+t-038,Project Alpha ,Legal,Asha,1687,WIP,2026-11-08,07/11/2026,95.5
+t-039,Project Alpha ,Legal,Asha,2486,Done,9 Nov 2026,2026-11-09,82.8
+t-040,Project Alpha,Legal,Asha,2021,done ,03/11/2026,2026-11-03,83.6
+t-006,Project Alpha,Software,Asha,4905,WIP,12 Nov 2026,12/11/2026,96.3
+t-011,Project Alpha ,E-learning,Karan,860,COMPLETED,05/11/2026,07/11/2026,91.0

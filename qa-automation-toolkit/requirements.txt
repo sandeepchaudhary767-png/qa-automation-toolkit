@@ -1,0 +1,4 @@
+pandas>=2.0
+openpyxl>=3.1
+# Optional: only needed for the LLM-as-judge mode
+# anthropic>=0.40

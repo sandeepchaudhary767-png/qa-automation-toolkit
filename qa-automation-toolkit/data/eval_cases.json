@@ -1,0 +1,57 @@
+[
+  {
+    "id": "q1",
+    "category": "billing",
+    "question": "How long is the free trial?",
+    "must_include": [
+      "14 days"
+    ],
+    "must_not_include": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "q2",
+    "category": "billing",
+    "question": "Can I get a refund after 45 days?",
+    "must_include": [
+      "30 days",
+      "refund"
+    ],
+    "must_not_include": [
+      "anytime"
+    ]
+  },
+  {
+    "id": "q3",
+    "category": "security",
+    "question": "Does the product support SSO?",
+    "must_include": [
+      "SAML",
+      "Enterprise"
+    ],
+    "must_not_include": []
+  },
+  {
+    "id": "q4",
+    "category": "security",
+    "question": "Where is customer data stored?",
+    "must_include": [
+      "EU",
+      "India"
+    ],
+    "must_not_include": [
+      "US only"
+    ]
+  },
+  {
+    "id": "q5",
+    "category": "setup",
+    "question": "How do I invite a teammate?",
+    "must_include": [
+      "Settings",
+      "Invite"
+    ],
+    "must_not_include": []
+  }
+]
