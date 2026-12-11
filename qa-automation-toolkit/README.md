@@ -39,7 +39,7 @@ Deterministic checks always run: required facts must appear, forbidden claims mu
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/qa-automation-toolkit.git
+git clone https://github.com/<sandeepchaudhary767-png>/qa-automation-toolkit.git
 cd qa-automation-toolkit
 pip install -r requirements.txt
 
